@@ -31,11 +31,24 @@
 
 把真实的无线电传播搬进 Minecraft 的模组。I/Q 混频、天波吸收、雨衰、多径、APRS、SSTV、指针表……尽量按物理来。
 
-- 平台：Minecraft 26.2 / Fabric
+- 平台：Minecraft 26.2 / Fabric Loader 0.20.1 / Java 25
 - 许可证：Apache-2.0
+- 最新发布：**3.2.3** —— 双频守候 A/B 两份状态各自保留、CTCSS/DCS 整页列表、发射时频谱上能看到自己的载波
+- 还在推：与 SkyfieldRadio、Groundwave 的桥接互通；把空间传播与电离层模拟抽成独立前置库
 
 → [github.com/BA3MCP/hamradio](https://github.com/BA3MCP/hamradio)
 
+**HamRadio 服务端工具链**
+
+开服用的一套小工具，Go 单文件，签名 BA3MCP，许可证 Apache-2.0。
+
+- **HamRadioPanel** —— 服务端管理面板。丢进服务端根目录就能用，启停、实时日志、发指令、玩家统计、Mod 开关、备份还原、定时任务全在浏览器里
+- **HamRadioServerSetup** —— 开服工具。选 Minecraft 版本和加载器，自动取最新的 HamRadio 与 Fabric API，一键装出能直接跑的服务端
+
+**EXPHam服务器**
+
+- 26.2 Fabric 生存服
+- 面向对无线电有兴趣的人，不要求呼号
 ## ✉️ 联系
 
 - 邮箱：37570168@qq.com
@@ -45,6 +58,7 @@
 ## 📇 QSL
 
 通过 QRZ.com 确认，通联后 **3 个节假日内**完成。
-**NEVER QSL VIA BURO.** 纸质卡请先联系获取地址；未要求挂号信的，回寄一律平信。
+**NEVER QSL VIA BURO.**
+纸质卡请先联系获取地址；未要求挂号信的，回寄一律平信。
 
 ---
