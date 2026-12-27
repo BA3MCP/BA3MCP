@@ -44,6 +44,16 @@
 
 - **HamRadioPanel** —— 服务端管理面板。丢进服务端根目录就能用，启停、实时日志、发指令、玩家统计、Mod 开关、备份还原、定时任务全在浏览器里
 - **HamRadioServerSetup** —— 开服工具。选 Minecraft 版本和加载器，自动取最新的 HamRadio 与 Fabric API，一键装出能直接跑的服务端
+  **HamRadio-wxsat — 气象卫星地面站**
+
+HamRadio 的附属。架天线、串低噪放与带通、拉同轴、插 USB SDR，按真实链路预算判断过境时收不收得到，再把落地的扫描行解成地表图。
+
+- 平台：Minecraft 26.2 / Fabric Loader 0.20.1 / Java 25，前置 HamRadio 3.2.3
+- 许可证：Apache-2.0
+- 最新发布：**1.1.3** —— 17 颗现役气象卫星，APT / LRPT / HRIT 三套解调，星历按组区一次拉全，站点与底图导出给面板地图页
+- 还在推：X 波段（AHRPT / HRPT）接收链；地面站链路与主模组共用的部分并进前置库
+
+→ [github.com/BA3MCP/HamRadio-wxsat](https://github.com/BA3MCP/HamRadio-wxsat)
 
 **EXPHam服务器**
 
