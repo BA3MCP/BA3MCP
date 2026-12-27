@@ -44,7 +44,7 @@
 
 - **HamRadioPanel** —— 服务端管理面板。丢进服务端根目录就能用，启停、实时日志、发指令、玩家统计、Mod 开关、备份还原、定时任务全在浏览器里
 - **HamRadioServerSetup** —— 开服工具。选 Minecraft 版本和加载器，自动取最新的 HamRadio 与 Fabric API，一键装出能直接跑的服务端
- **HamRadio-wxsat — 气象卫星地面站**
+- **HamRadio-wxsat — 气象卫星地面站**
 
 HamRadio 的附属。架天线、串低噪放与带通、拉同轴、插 USB SDR，按真实链路预算判断过境时收不收得到，再把落地的扫描行解成地表图。
 
