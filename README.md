@@ -17,7 +17,6 @@
   <img alt="Amateur Radio" src="https://img.shields.io/badge/Amateur%20Radio-FF6600?style=for-the-badge">
 </p>
 
-
 ---
 
 ## 📻 Station
@@ -47,25 +46,38 @@
 
 - 平台：Minecraft 26.2 / Fabric Loader 0.20.1 / Java 25
 - 许可证：Apache-2.0
-- 最新发布：**3.2.4** —— 双频守候 A/B 两份状态各自保留、CTCSS/DCS 整页列表、发射时频谱上能看到自己的载波
+- 最新发布：**3.3.2** —— 服务端网页桥接 WebBridge，网站地图站能看位置、能听电台，收听只复制已解调的帧、不另外耗电；电离层剖面整圈铺点
 - 还在推：与 SkyfieldRadio、Groundwave 的桥接互通；把空间传播与电离层模拟抽成独立前置库
 
 → [github.com/BA3MCP/hamradio](https://github.com/BA3MCP/hamradio)
 
-**HamRadio 服务端工具链**
+**HamRadioPanel — 服务端管理面板**
 
-开服用的一套小工具，Go 单文件，签名 BA3MCP，许可证 Apache-2.0。
+开服用的本地面板。丢进服务端根目录就能用，启停、实时日志、发指令、玩家统计、Mod 开关、备份还原、定时任务全在浏览器里。
 
-- **HamRadioPanel** —— 服务端管理面板。丢进服务端根目录就能用，启停、实时日志、发指令、玩家统计、Mod 开关、备份还原、定时任务全在浏览器里
-- **HamRadioServerSetup** —— 开服工具。选 Minecraft 版本和加载器，自动取最新的 HamRadio 与 Fabric API，一键装出能直接跑的服务端
-  
+- 平台：Windows，Go 单文件，零配置，自动探测 Java
+- 许可证：Apache-2.0
+- 最新发布：**2.0.0**
+
+→ [github.com/BA3MCP/HamRadioPanel](https://github.com/BA3MCP/HamRadioPanel)
+
+**HamRadioServerSetup — 开服工具**
+
+选 Minecraft 版本和加载器，自动取最新的 HamRadio 与 Fabric API，一键装出能直接跑的服务端，省得手动摆 mods 与启动参数。
+
+- 平台：Windows，Go 单文件
+- 许可证：Apache-2.0
+- 最新发布：**2.0.0**
+
+→ [github.com/BA3MCP/HamRadioServerSetup](https://github.com/BA3MCP/HamRadioServerSetup)
+
 **HamRadio-wxsat — 气象卫星地面站**
 
 HamRadio 的附属。架天线、串低噪放与带通、拉同轴、插 USB SDR，按真实链路预算判断过境时收不收得到，再把落地的扫描行解成地表图。
 
-- 平台：Minecraft 26.2 / Fabric Loader 0.20.1 / Java 25，前置 HamRadio 3.2.3
+- 平台：Minecraft 26.2 / Fabric Loader 0.20.1 / Java 25，前置 HamRadio 3.2.3 以上
 - 许可证：Apache-2.0
-- 最新发布：**1.1.4** —— 17 颗现役气象卫星，APT / LRPT / HRIT 三套解调，星历按组区一次拉全，站点与底图导出给面板地图页
+- 最新发布：**1.2.0** —— 成像是 Minecraft 地形本体，1 格 1 米，覆盖按各星下点分辨率换算，云按可见光与红外分别叠在图上；1.1.4 的 17 颗现役气象卫星、APT / LRPT / HRIT 三套解调、星历按组区一次拉全、站点与底图导出都还在
 - 还在推：X 波段（AHRPT / HRPT）接收链；地面站链路与主模组共用的部分并进前置库
 
 → [github.com/BA3MCP/HamRadio-wxsat](https://github.com/BA3MCP/HamRadio-wxsat)
@@ -74,6 +86,29 @@ HamRadio 的附属。架天线、串低噪放与带通、拉同轴、插 USB SDR
 
 - 26.2 Fabric 生存服
 - 面向对无线电有兴趣的人，不要求呼号
+- 服务器就用上面这套模组与地图站，地址只在群里给
+
+**expham-web — 服务器地图站**
+
+直接读服务端的 mca 存档现算瓦片，浏览器里就能拖动缩放看整张地图，三个维度都在。玩家带名字与朝向，电台设备单列一页，点一下就能听这台机器正在守的频率。瓦片走金字塔加三级缓存，启动时由粗到细全量预热，几百块瓦片几秒算完。
+
+- 平台：Windows，Go 单文件，默认端口 25572
+- 许可证：Apache-2.0
+- 最新发布：**1.2.0** —— 全量预热、区块并行解析、生成进度角标、开局按存档范围自适应视野
+- 配套：HamRadio 3.3.2 的 WebBridge 推位置和设备，网站不在线时游戏侧无影响
+
+→ [github.com/BA3MCP/expham-web](https://github.com/BA3MCP/expham-web)
+
+**exphamz-site — 群介绍页托管**
+
+一个 exe 把群介绍页托管出去，页面嵌在二进制里，双击就开站，本机、局域网、公网地址一起打印。支持挂外部目录改页面不用重编，也支持访问口令。页面深色浅色两套冷色主题，选择记在浏览器里。
+
+- 平台：Windows，Go 单文件，默认端口 25573
+- 许可证：Apache-2.0
+- 最新发布：**1.2.0** —— 深浅色切换，公告与友链走远程文本，5 分钟自动刷新
+
+→ [github.com/BA3MCP/exphamz-site](https://github.com/BA3MCP/exphamz-site)
+
 ## ✉️ 联系
 
 - 邮箱：37570168@qq.com
