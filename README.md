@@ -47,7 +47,7 @@
 
 - 平台：Minecraft 26.2 / Fabric Loader 0.20.1 / Java 25
 - 许可证：Apache-2.0
-- 最新发布：**3.2.3** —— 双频守候 A/B 两份状态各自保留、CTCSS/DCS 整页列表、发射时频谱上能看到自己的载波
+- 最新发布：**3.2.4** —— 双频守候 A/B 两份状态各自保留、CTCSS/DCS 整页列表、发射时频谱上能看到自己的载波
 - 还在推：与 SkyfieldRadio、Groundwave 的桥接互通；把空间传播与电离层模拟抽成独立前置库
 
 → [github.com/BA3MCP/hamradio](https://github.com/BA3MCP/hamradio)
@@ -65,7 +65,7 @@ HamRadio 的附属。架天线、串低噪放与带通、拉同轴、插 USB SDR
 
 - 平台：Minecraft 26.2 / Fabric Loader 0.20.1 / Java 25，前置 HamRadio 3.2.3
 - 许可证：Apache-2.0
-- 最新发布：**1.1.3** —— 17 颗现役气象卫星，APT / LRPT / HRIT 三套解调，星历按组区一次拉全，站点与底图导出给面板地图页
+- 最新发布：**1.1.4** —— 17 颗现役气象卫星，APT / LRPT / HRIT 三套解调，星历按组区一次拉全，站点与底图导出给面板地图页
 - 还在推：X 波段（AHRPT / HRPT）接收链；地面站链路与主模组共用的部分并进前置库
 
 → [github.com/BA3MCP/HamRadio-wxsat](https://github.com/BA3MCP/HamRadio-wxsat)
